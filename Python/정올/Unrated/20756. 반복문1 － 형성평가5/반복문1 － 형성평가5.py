@@ -1,8 +1,9 @@
 n = int(input())
 total = 1
+i = 1
 
-for i in range(1, n + 1):
+while total < n:
     total *= i
-    if total >= n:
-        print(total)
-        break
+    i += 1
+
+print(total)
